@@ -26,6 +26,7 @@ If you only want to repeat the experiments, `train.csv` and `test.csv` are alrea
 - `results_table.csv`: accuracy, macro-F1 and number of errors for every setting.
 - `errors_25w.csv`: the errors of the 25-word run, shuffled with seed 42 (rows 0-9 studied by Yara, rows 10-19 by Remas).
 - `top_words.png`: the 15 most informative words for each author.
+- low_confidence.csv: Contains the predictions where the model's confidence score was low, used for manual error analysis.
 
 ## Results (test set)
 
