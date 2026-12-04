@@ -1,8 +1,0 @@
-experiment,test passages,accuracy,macro F1,errors
-Baseline (always Austen),634,0.5,0.3333,317
-"Naive Bayes, 100 words",634,0.9968,0.9968,2
-"NB, stop words removed",634,0.9984,0.9984,1
-"NB, names masked",634,0.9968,0.9968,2
-"NB, short passages (25 words)",2536,0.9744,0.9744,65
-"NB, 25 words, stop words removed",2536,0.9767,0.9767,59
-"NB, 25 words, names masked",2536,0.9618,0.9617,97
