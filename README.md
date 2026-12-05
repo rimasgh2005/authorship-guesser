@@ -1,6 +1,6 @@
 # Who Wrote This? An Authorship Guesser for Two Authors
 
-CS1763 Natural Language Processing, Al-Baha University (project by Yara Sultan and Remas Saleh).
+CS1763 Natural Language Processing, Al-Baha University (project by Yara Sultan and Rimas Saleh).
 
 The tool reads a short English passage and decides who wrote it: **Jane Austen** (*Emma*) or **Herman Melville** (*Moby Dick*). It compares a majority-class baseline with a bag-of-words **Naive Bayes** classifier and runs four small experiments (stop words removed, names masked, chapter headings removed, 25-word passages).
 
