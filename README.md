@@ -1,6 +1,6 @@
 # Who Wrote This? An Authorship Guesser for Two Authors
 
-CS1763 Natural Language Processing, Al-Baha University (project by Yara Sultan Alghamdi and Remas Saleh).
+CS1763 Natural Language Processing, Al-Baha University (project by Yara Sultan and Remas Saleh).
 
 The tool reads a short English passage and decides who wrote it: **Jane Austen** (*Emma*) or **Herman Melville** (*Moby Dick*). It compares a majority-class baseline with a bag-of-words **Naive Bayes** classifier and runs four small experiments (stop words removed, names masked, chapter headings removed, 25-word passages).
 
@@ -55,4 +55,4 @@ python predict.py "Paste a short English passage here ..."   # the small tool
 - Every setting was run once on the test set; nothing was tuned on it. The 25-word experiment was added after we saw that the 100-word run had only 2 errors.
 - Earlier exploratory notebooks and files were removed from this repository (they used a different 200-word split); all numbers in the report come from `experiments.py`.
 - The full report (method, results, error analysis) is in the submitted report.
-- AI use: we used Claude (Anthropic); see Section 8 of the report.
+- AI use: we used deepseek; see Section 8 of the report.
